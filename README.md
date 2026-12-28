@@ -91,13 +91,25 @@ needs an update, so please
 
 ## Supported sites
 
-| | | |
-|---|---|---|
-| Amazon | Apple TV | Facebook |
-| GitHub | Gravatar | Instagram |
-| MyFitnessPal | Netflix | Pinterest |
-| Snapchat | Spotify | WordPress |
-| X | HudsonRock (infostealer leaks) | |
+Each check probes a public endpoint that reveals whether an email is registered,
+without ever logging in. The method is the flow it borrows that signal from.
+
+| Site | Method |
+|---|---|
+| Amazon | Login page |
+| Apple TV | Login (Apple ID) |
+| Facebook | Password recovery |
+| GitHub | Sign-up |
+| Gravatar | Avatar lookup |
+| Instagram | Sign-up |
+| MyFitnessPal | Sign-up |
+| Netflix | Sign-up |
+| Pinterest | Sign-up |
+| Snapchat | Account lookup |
+| Spotify | Sign-up |
+| WordPress | Sign-up |
+| X | Sign-up |
+| HudsonRock | Infostealer-leak database |
 
 ## Contributing
 
