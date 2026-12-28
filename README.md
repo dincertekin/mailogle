@@ -18,7 +18,7 @@ Give mailogle an email address and it checks 13 sites in parallel, without
 logging in to any of them. It also looks the address up in HudsonRock's
 database of infostealer leaks.
 
-![mailogle scanning test@gmail.com and printing a table of results](images/demo.gif)
+![mailogle scanning test@gmail.com and printing a table of results](images/demo.gif?v=2)
 
 > [!IMPORTANT]
 > mailogle is for OSINT research, security assessments and checking your own

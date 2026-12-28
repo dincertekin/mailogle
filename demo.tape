@@ -5,9 +5,9 @@ Output images/demo.gif
 Require python
 
 Set Shell "bash"
-Set FontSize 20
-Set Width 1560
-Set Height 1260
+Set FontSize 19
+Set Width 1120
+Set Height 1000
 Set Padding 28
 Set WindowBar Colorful
 Set BorderRadius 12
